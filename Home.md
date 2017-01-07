@@ -1,0 +1,1 @@
+Macros is a SpongeAPI plugin that allows users to simplify command usage with macros.
